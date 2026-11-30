@@ -1,0 +1,16 @@
+# Dependencies
+/node_modules
+/.next/
+/out/
+/build
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+credentials.json
+
+# Logs & OS
+npm-debug.log*
+.vercel
+.DS_Store
